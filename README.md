@@ -1,7 +1,15 @@
 ## Hi there 👋
 
-I'm Tin, a Robotic student in HCMUT University.                                                                                             
-I want to build more robot projects as i could.                                                                                                  
-I use Autodesk Fusion, Easyeda, and also know python and C language.                                                              
-How to reach me: https://www.facebook.com/tin.huynhtruong.5?locale=vi_VN                                                          
+# Huynh Truong Tin 
+Robotics Engineering Student | Embedded Systems | AI for Robotics
 
+## About Me
+Second-year Robotics Engineering student at HCMUT university.    
+
+## Technical Skills
+- Python / C
+- Autodesk Fusion
+- Easyeda
+                                            
+## Projects
+- Line Follower Robot (PID control)
